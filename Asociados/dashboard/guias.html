@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Panel Guías</title>
+
+<link rel="stylesheet" href="../assets/css/dashboard.css">
+<link rel="stylesheet" href="../assets/css/guias.css">
+
+<!-- ================= LIBRERÍAS ================= -->
+
+<!-- Supabase -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- PDF -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<!-- Código de barras -->
+<script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.5/dist/JsBarcode.all.min.js"></script>
+
+<!-- QR -->
+<script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+
+</head>
+
+<!-- ❌ quitamos onload -->
+<body>
+
+<div class="sidebar">
+    <h2>Guías</h2>
+    <ul>
+        <li onclick="mostrarModulo()">Generar Guía</li>
+        <li onclick="logout()">Cerrar sesión</li>
+    </ul>
+</div>
+
+<div class="main">
+    <h1>Generador de Guías</h1>
+    <div id="moduloGuias"></div>
+</div>
+
+<!-- ================= CONFIG ================= -->
+
+<!-- Supabase config -->
+<script src="../assets/js/supabase.js"></script>
+
+<!-- Sesión -->
+<script src="../assets/js/session.js"></script>
+
+<!-- Lógica -->
+<script src="../assets/js/guias.js"></script>
+
+</body>
+</html>
